@@ -1,0 +1,10 @@
+task,seeds,scenes_per_seed,A2A,StepUp
+Can PH,3,150,85.6,91.3
+Square PH,3,150,74.7,90.9
+Coffee,3,150,77.8,87.1
+Three-Piece Assembly,3,150,6.0,20.4
+Transport,3,150,1.3,49.8
+Can MH,3,50,56.0,84.7
+Square MH,3,50,0.0,58.7
+ToolHang,3,50,1.3,10.0
+Threading,3,50,60.7,58.0

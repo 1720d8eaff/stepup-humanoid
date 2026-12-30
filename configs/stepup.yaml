@@ -1,0 +1,28 @@
+# 放到 roboverse_learn/il/configs/policy_config/ 下使用。数值与论文实验一致。
+defaults:
+  - a2a_noise
+  - _self_
+
+_target_: stepup.policy.StepUpPolicy
+
+history_noise_std: 0.1
+flow_matcher:
+  _target_: roboverse_learn.il.utils.flow.flow_matchers.ConditionalFlowMatcher
+  sigma: 0.0
+  num_sampling_steps: 1
+
+# 随机器人和任务改动
+state_dim: 29                               # 关节状态维数
+grip_joints: "14,15,16,17;20,21,22,23"      # 每只手的手指关节下标，分号隔开两只手
+train_zarr: ${dataset_config.zarr_path}     # 关键帧标签从训练数据自身计算
+
+# 所有任务相同
+directions: 16
+max_deg: 5.0
+tail_deg: 10.0
+tail_prob: 0.1
+warmup: 1000
+weak_weight: 1.0
+strong_weight: 0.5
+cycle_weight: 0.1
+keyframe_weight: 1.0

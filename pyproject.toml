@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "stepup-humanoid"
+version = "1.0.0"
+description = "One-step action generation for humanoid manipulation"
+requires-python = ">=3.10"
+dependencies = ["numpy", "torch", "zarr<3"]
+
+[tool.setuptools]
+packages = ["stepup"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
